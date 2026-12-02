@@ -30,16 +30,37 @@ void reverse_text() {
     (void)rev;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int amber_lantern();
-extern "C" void swift_thorn();
-extern "C" void swift_fjord();
+extern "C" void still_maple();
+extern "C" void gentle_ripple();
+extern "C" void calm_harbor();
+extern "C" void vivid_hollow();
 
 int main() {
     pick_max();
     count_zeros();
     sum_evens();
     reverse_text();
-    swift_thorn();
-    swift_fjord();
+    bit_flip();
+    gcd_triple();
+    still_maple();
+    gentle_ripple();
+    calm_harbor();
+    vivid_hollow();
     return amber_lantern();
 }
