@@ -45,11 +45,27 @@ void gcd_triple() {
     (void)g;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
 extern "C" int amber_lantern();
-extern "C" void still_maple();
-extern "C" void gentle_ripple();
-extern "C" void calm_harbor();
-extern "C" void vivid_hollow();
+extern "C" void lucid_bridge();
+extern "C" void noble_bridge();
+extern "C" void silver_bridge();
 
 int main() {
     pick_max();
@@ -58,9 +74,10 @@ int main() {
     reverse_text();
     bit_flip();
     gcd_triple();
-    still_maple();
-    gentle_ripple();
-    calm_harbor();
-    vivid_hollow();
+    balanced_sum();
+    center_digit();
+    lucid_bridge();
+    noble_bridge();
+    silver_bridge();
     return amber_lantern();
 }
