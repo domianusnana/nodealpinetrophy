@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -36,15 +28,6 @@ void bit_flip() {
     (void)flipped;
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 void balanced_sum() {
     int left = 1 + 2 + 3;
     int right = 4 + 2;
@@ -63,21 +46,19 @@ void center_digit() {
 }
 
 extern "C" int amber_lantern();
-extern "C" void lucid_bridge();
-extern "C" void noble_bridge();
-extern "C" void silver_bridge();
+extern "C" void ivory_cove();
+extern "C" void frost_ripple();
+extern "C" void subtle_ripple();
 
 int main() {
-    pick_max();
     count_zeros();
     sum_evens();
     reverse_text();
     bit_flip();
-    gcd_triple();
     balanced_sum();
     center_digit();
-    lucid_bridge();
-    noble_bridge();
-    silver_bridge();
+    ivory_cove();
+    frost_ripple();
+    subtle_ripple();
     return amber_lantern();
 }
